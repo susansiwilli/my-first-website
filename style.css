@@ -1,0 +1,36 @@
+/* This styles the whole page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4ff;
+  color: #222222;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* The big heading */
+h1 {
+  color: #2a9d8f;
+}
+
+/* The smaller heading */
+h2 {
+  color: #333333;
+}
+
+/* The button */
+button {
+  background-color: #4a3fd1;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* What the button does when your mouse is on it */
+button:hover {
+  background-color: #3a30a8;
+}
